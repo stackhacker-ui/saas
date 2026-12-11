@@ -17,7 +17,7 @@
   "dependencies": {
     "@iconify-json/lucide": "^1.2.165",
     "@iconify-json/mdi": "^1.2.3",
-    "@iconify-json/simple-icons": "^1.2.105",
+    "@iconify-json/simple-icons": "^1.2.106",
     "@nuxt/content": "^3.17.0",
     "@nuxt/icon": "^2.6.5",
     "@nuxtjs/color-mode": "^3.5.2",
